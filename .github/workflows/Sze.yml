@@ -28,7 +28,7 @@ jobs:
           python-version: '3.x'
 
       - name: Download Original Playlist
-        run: curl -L "https://alex4528.site/playlist/jtv.m3u" -o jin.m3u
+        run: curl -L "https://clarity-tv.vercel.app/api/playlist/?id=ALLINONE" -o jin.m3u
 
       - name: Extract Links and Create New Playlist
         shell: python
