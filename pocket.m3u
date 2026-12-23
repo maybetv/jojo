@@ -245,43 +245,43 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ABPNadu_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
 #KODIPROP:inputstream.adaptive.license_key=06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba,45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=440eb66af05467284f2a6891f8ed580c23d5d199e1348d9e6542ffb863a23930
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=4f2c16670acc1462fc6eb6093167d724a30cb0ab86309ae49137f40a9bff61d7
 
 #EXTINF:-1 tvg-id="ts235" group-title="Sports" tvg-logo="https://tatalogo.pages.dev/235.png",Star Sports 2 HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b99144f27b865d6ba1007fead82b2783:b2f10f09a771327b9bc69484d78e4595,c1ea31b9099b5030b14b67b41dc547d2:db74fb55442bc9cf7e8e9f364b3fe37f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=c1d81264c9252711ae4be290d076fa268274f71c69b1190295a95cde3a12dddb
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=41fbd387e09e0b8c7eabbb73dfef4f4235a11c0c014289dd73db7b2bf0a5a8ff
 
 #EXTINF:-1 tvg-id="ts664" group-title="Sports" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-31405-jm2isen4-v1/imageContent-31405-jm2isen4-m1.png",Star Sports 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=44fa56d83b0e15addcc910a4abeccb1267dfdc853f6bfd616aea5eae9539a4b5
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=8cd5375adb58c6f5833542a21a584779915870082597ed375f8d5aa1e8986b0c
 
 #EXTINF:-1 tvg-id="ts1909" group-title="Sports" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/SS1TAMHD_Thumbnail-v1/SS1TAMHD_Thumbnail.png",Star Sports 1 Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=5003d69608968703e78e4514a2fe3663097a438b8a613f50099700de1e8b4da1
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=01a76197c369209cdb88de54c0fb9d40e80cb1d1da34220479260fa0f4e36a60
 
 #EXTINF:-1 tvg-id="ts1908" group-title="Sports" tvg-logo="https://i.ibb.co/B26cyzHQ/Picsart-25-09-02-15-54-57-364.png",Star Sports 2 Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=92cfd893ab8551d59a773afce91fc790:906e0d6c4accf6bdaad9a6167f8ae53a,bd9dfd385dbc56a99a048f88d3828571:eecf613dad0b8250ffaddc7ba86be68b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=a8e07329707ab9f197518bcef9308967b9d9210825f726536a926280977cd33f
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798028652~exp=1798050252~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=c30b954c0a7e1cb76fff510fa7546ebff3fe80145a2f8ff0e98099425b1fadba
 
 #EXTINF:-1 tvg-id="460" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-7891-j75vq7k0-v1/imageContent-7891-j75vq7k0-m1.PNG" group-title="Sports",Star Sports 1 Select HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a,8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=1eea013e9c3966d193eb04c8fc722967f32f258bd7999c5fcc98fea2fba5fcb8
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=b05c1510fac9d0b58d146adac663d2990ea10d934e39379dcd7e0375e0355443
 
 #EXTINF:-1 tvg-id="461" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11791-j9kyqpy8-v1/imageContent-11791-j9kyqpy8-m1.png" group-title="Sports",Star Sports 2 Select HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c443dffefb256a5b7a1364cc4af3529:1d78f35200eb5977a95de669788cf128,25fbb2a932b25e9aacae947b2f873d3c:ac6a6a416b9d26be6819e80c2fe5d39f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797963974~exp=1797985574~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=803eb19f844d4ac9d3bb784fb23ae64cf230d7a6bfe7ce173a02c8b16b7062c1
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1798028651~exp=1798050251~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=893342918bde331c6d3fcb89cfdc0d0f03bcf1e6955667d68792de8340fb5738
 
 #EXTINF:-1 tvg-id="162" tvg-logo="https://tatalogo.pages.dev/81.png" group-title="Sports", Sony Sports Ten 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
@@ -388,7 +388,7 @@ https://wbd.skandha.tv/Kids/Kids.isml/.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d47f3928511059edaf93dd22bee23d37:f6adc793045dc831d82c2ea9f999bbc9
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYBen_MOB/WDVLive/index.mpd?__hdnea__=st=1797990641~exp=1798077041~acl=/*~hmac=5af28be59c011597633516c5d0864e6a00cae58d8737ba7d659fba6a4c1b9a29
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYHin_MOB/WDVLive/index.mpd?__hdnea__=st=1797990641~exp=1798077041~acl=/*~hmac=5af28be59c011597633516c5d0864e6a00cae58d8737ba7d659fba6a4c1b9a29
 
 #EXTINF:-1 tvg-id="1226" group-title="Kids" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/NickHDPlus_Thumbnail_c2d3ac26-019f-4f66-9dec-8c1228f92ddf.png",Nick HD+
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -908,7 +908,7 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-q6b5i9hiuzgr7.m3u8
 #EXTINF:-1 tvg-id="IN39000282A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000282A_20260818T082707SQUARE.png" group-title="Movies",Thalaivar Hits
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-o04j2sbe7m4xh.m3u8
 
-#EXTINF:-1 tvg-id="24.7.Dummy" tvg-name="Z Athiradi" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-9z51095521/list/1920x1080list6f1e79424248472c9862719b39b65e4bb5c0371f130e4e83ab61fc63dbd0c574.png" group-title="Movies", Zee Athiradi
+#EXTINF:-1 tvg-id="24.7.Dummy" tvg-name="Z Athiradi" tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-9z51095521/channel_web/170x120a820523ab90e4b00812284131467f0a499c24eff7ec64ac49579eb5d8b1fa1f3.png" group-title="Movies", Zee Athiradi
 https://zee5.cdn.runn.tv/zfast/stream/zeeathd/playlist.m3u8
 #EXTINF:-1 tvg-id="24.7.Dummy" group-title="Movies" tvg-logo="https://yt3.googleusercontent.com/ZgcEXEs5p68kfy7XRit12tc8buuPjRtjQD-qiPWw0uixmUBMX3dPX-nRry5eHRGomLg0SBJ1=s900-c-k-c0x00ffffff-no-rj",Superfine Films Tamil
 https://supflm.cdn.runn.tv/runntv/stream/suptam/playlist.m3u8
@@ -2043,11 +2043,9 @@ https://ipcloud.live/mmtv/jeyamplus/index.m3u8
 https://tvstream.cloudlive24.com/live/c882af65-7145-4e9b-9fc0-bffede00e640.m3u8
 #EXTINF:-1 tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739531400_IMG_2914.PNG" group-title="Local Channels",RJ TAMIL
 https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8
-#EXTINF:-1 tvg-id="SVChannel" tvg-logo="" tvg-region="Unknown" group-title="Local Channels",SV Channel
-http://svchannel.live.mystreams.in/live/svchannel/index.m3u8
 #EXTINF:-1 tvg-id="JRPTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739251156_JRP%20.png" tvg-region="Madurai" group-title="Local Channels",JRP TV
 https://ipcloud.live/jrptv/jrphd/index.m3u8
-#EXTINF:-1 tvg-id="DeavathaiTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784822125_LOGO%20New%20(1).png" tvg-region="Unknown" group-title="Local Channels",Deavathai TV
+#EXTINF:-1 tvg-id="DeavathaiTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784822125_LOGO%20New%20(1).png" tvg-region="Unknown" group-title="Local Channels",Devathai TV
 https://ipcloud.live/devadhaitv/devadhaitv/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Local Channels", RV TV HD
 https://ipcloud.live/rvtv/rvtvhd/index.m3u8
@@ -2071,7 +2069,7 @@ https://live.onecloudlive.in/ragatv/ragatvhd/index.m3u8
 https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/index.m3u8
 #EXTINF:-1 tvg-id="IlanTV" tvg-logo="" tvg-region="Unknown" group-title="Local Channels",Ilan TV
 https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
-#EXTINF:-1 tvg-name="MAYA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1794827296.webp" group-title="Local Channels",MAYA TV
+#EXTINF:-1 tvg-name="MAYA TV" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1795667681_WhatsApp Image 2026-11-26 at 9.59.28 AM.jpeg" group-title="Local Channels",MAYA TV
 https://rtmphub.in/hls/mayatv/live/boBU27hMXnkmyZvnEZZCxzaER8A6UG8k/index.m3u8
 #EXTINF:-1 tvg-id="MaduraTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1772719964_madhura tv.png" tvg-region="Madurai" group-title="Local Channels",Madura TV
 https://stream.onecloudlive.in/mm/maduratv/index.m3u8
@@ -2079,10 +2077,8 @@ https://stream.onecloudlive.in/mm/maduratv/index.m3u8
 https://stream.onecloudlive.in/toptv/toptvhd/index.m3u8
 #EXTINF:-1 tvg-id="VajraTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1765194315_203%20VAJRA%20NEW%20LOGO%202.png" tvg-region="" group-title="Local Channels",Vajra TV
 https://mmtv.stream.onecloudlive.in/mmtv/vajramtv/index.m3u8
-#EXTINF:-1 tvg-id="VajraTV" tvg-logo="https://www.ashokadigital.net/_next/image?url=https%3A%2F%2Flivetv.ashokadigital.net%2Fupload%2Flogo%2F1765194315_203%2520VAJRA%2520NEW%2520LOGO%25202.png&w=1920&q=75" group-title="Local Channels",Vajra TV
+#EXTINF:-1 tvg-id="VajramTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1765194225_202%20vajram%20tv%20new%20png.png" group-title="Local Channels",Vajram TV
 http://mmtv.stream.onecloudlive.in/mmtv/vajratvtac/index.m3u8
-#EXTINF:-1 tvg-id="VajramTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1765194225_202%20vajram%20tv%20new%20png.png" tvg-region="" group-title="Local Channels",Vajram TV
-https://mmtv.stream.onecloudlive.in/mmtv/vajratv/index.m3u8
 #EXTINF:-1 tvg-id="158" tvg-name="Agilam Tv" tvg-logo="https://i.ibb.co/zHsXQ0Vk/1000122174.jpg" group-title="Local Channels",Agilam Tv
 https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.mpd
 #EXTINF:-1 tvg-id="ThentamilTV" tvg-logo="https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ThentamilTV.png" tvg-region="" group-title="Local Channels",Thentamil TV
@@ -2111,7 +2107,7 @@ https://stream.onecloudlive.in/thangamtv/thangamtvhd/index.m3u8
 https://live.onecloudlive.in/jmhd/jmtv/index.m3u8
 #EXTINF:-1 tvg-name="deiveegam tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790782567_Glossy Golden Tamil Temple Emblem.png" group-title="Local Channels",deiveegam tv
 https://app.ashokadigital.net/app/6196d7ff/index.m3u8
-#EXTINF:-1 tvg-id="JayTV" tvg-logo="" group-title="Local Channels",Jay TV
+#EXTINF:-1 tvg-id="JayTV" tvg-logo="https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/JayTV.png" group-title="Local Channels",Jay TV
 https://stream.onecloudlive.in/jaytv/jaytvhd/index.m3u8
 #EXTINF:-1 tvg-id="GopuramTV" tvg-logo="https://api.maduraiiptv.in/uploads/channel/logos/1788507469.webp" tvg-region="Unknown" group-title="Local Channels",Gopuram TV
 https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8
@@ -2121,7 +2117,7 @@ https://maruthitv.stream.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8
 https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Periyar Vision" tvg-logo="https://i.ibb.co/8nmGn4FY/Periyar-Vision.jpg" group-title="Local Channels", Periyar Vision
 https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Local Channels", NILA TV PANNUR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/NilaTVPannur.png" group-title="Local Channels", NILA TV PANNUR
 https://live.olidigital.in/nilatv/nilatv/index.m3u8
 #EXTINF:-1 tvg-id="EzhilTV2" tvg-logo="https://bmcloud.in/apptest/uploads/688a642529460.png" tvg-region="Unknown" group-title="Local Channels",Ezhil TV
 http://ezhiltv.stream.onecloudlive.in/ezhiltv/ezhilhd/index.m3u8
@@ -2275,7 +2271,7 @@ https://live-stream.in/balatv/balatv/index.m3u8
 #EXTINF:-1 tvg-name="Ashoka Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794885011_3. ashoka tv.png" group-title="Local Channels",Ashoka Tv
 https://live-stream.in/ashokatv/ashokatv/index.m3u8
 #EXTINF:-1 tvg-name="velan tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784299507_ashoka-digital-320x180.gif" group-title="Local Channels",Velan tv
-https://account9.livebox.co.in/velantvhls/live.m3u8
+https://account8.livebox.co.in/velantvhls/live.m3u8
 #EXTINF:-1 tvg-id="SSSTV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1736392738_cf77d13b-c021-40e7-9596-ce3964e03fc9.png" group-title="Local Channels",SSS TV
 https://app.ashokadigital.net/app/74f6070c/index.m3u8
 #EXTINF:-1 tvg-name="thendral tv madurai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1748264819_thendral tv madurai.png" group-title="Local Channels",thendral tv madurai
