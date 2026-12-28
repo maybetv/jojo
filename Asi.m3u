@@ -69,8 +69,6 @@ http://202.70.146.135:8000/play/a06r/index.m3u8
 http://202.70.146.135:8000/play/a06q/index.m3u8
 #EXTINF:-1 group-title="-",STAR Plus HD - Rs 22.00
 http://202.70.146.135:8000/play/a009/index.m3u8
-#EXTINF:-1 group-title="-",STAR Plus HD - Rs 22.00 (clone)
-http://202.70.146.135:8000/play/a09l/index.m3u8
 #EXTINF:-1 group-title="-",Sonic - Rs 1.00
 http://202.70.146.135:8000/play/a02t/index.m3u8
 #EXTINF:-1 group-title="-",Sony Pal - Rs 0
