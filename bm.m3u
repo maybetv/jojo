@@ -1,5 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="bbs20-24hrs-malayalam" tvg-name="Bigg Boss Malayalam: 24 HRS Channel" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6575/1788707966575-h" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒 | BIGG BOSS 24/7",Bigg Boss Malayalam: 24 HRS Channel
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@dtv(Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1798682591~acl=%2f*~id=93a184f88d80d995e1b9745591901483~data=hdntl~hmac=50b431f9b99622984ee7775d410fdd3a1fe3cea1d8df0e6a2528a97b1bac9150","Referer":"https://www.hotstar.com/","Origin":"https://www.hotstar.com"}
-https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-mal-2026/28fdd2300bf04a60ac3c3318ff009886/index_6.m3u8?&hdntl=exp=1798682591~acl=%2f*~id=93a184f88d80d995e1b9745591901483~data=hdntl~hmac=50b431f9b99622984ee7775d410fdd3a1fe3cea1d8df0e6a2528a97b1bac9150
+#EXTHTTP:{"Cookie":"hdntl=exp=1798768176~acl=%2f*~id=654e1c3e5e2f0465472bd8090c0515f8~data=hdntl~hmac=9740e450207e38ab52bf9c025d8ef8c678b6ca1006afec67bca8a217a67799a4","Referer":"https://www.hotstar.com/","Origin":"https://www.hotstar.com"}
+https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-mal-2026/28fdd2300bf04a60ac3c3318ff009886/index_6.m3u8?&hdntl=exp=1798768176~acl=%2f*~id=654e1c3e5e2f0465472bd8090c0515f8~data=hdntl~hmac=9740e450207e38ab52bf9c025d8ef8c678b6ca1006afec67bca8a217a67799a4
